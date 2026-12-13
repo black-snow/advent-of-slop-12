@@ -1,4 +1,7 @@
-// The page starts here. This line only shows that it is published.
+import { start } from './game/game';
+
 const app = document.querySelector<HTMLElement>('#app');
 if (app === null) throw new Error('Missing #app in index.html');
-app.textContent = 'Nothing here yet.';
+const canvas = document.createElement('canvas');
+app.append(canvas);
+start(canvas);
